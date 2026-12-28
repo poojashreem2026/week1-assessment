@@ -1,7 +1,7 @@
-# week1-assessment
-Week 1 Assessment - Git, Terminal and Jupyter Notebook
-# Week 1 Assessment - Git and Jupyter NotebookEmployee Data Analysis using Python, Pandas,
-Git, Terminal and Jupyter Notebook.
+# Week 1 Assessment - Git and Jupyter Notebook
+
+## Project Overview
+Employee Data Analysis using Python, Pandas, Git, Terminal and Jupyter Notebook.
 
 ## Tools and Technologies
 - Python
