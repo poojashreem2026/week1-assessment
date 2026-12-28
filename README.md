@@ -1,4 +1,4 @@
-# week1-assessment
+# week1-Assessment-Employee Data Analysis
 Week 1 Assessment - Git, Terminal and Jupyter Notebook
 ## Project Overview
 Employee Data Analysis using Python, Pandas,
